@@ -10,7 +10,7 @@ ___
 `-cmpf`  
 `diff`  
 `-cmpa`  
-`-b -B`
-to start your solution from check folder you can type:
-`-sf`
+`-b -B`  
+to start your solution from check folder you can type:  
+`-sf`  
 `../../`  

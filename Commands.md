@@ -22,7 +22,10 @@ It will disable color output for geen OK and red WA, and compare files with diff
 * `-gseedt` generator_seed = time(0)
 * `-pat` pattern program name; pattern program can be used to generate correct answers for .in tests (for example `-pat pattern.py`
 * `-was` wrong answer stop; program will stop checking after first WA
+* `-tles` time limit exceeded stop; program will stop checking after first TLE
+* `-errs` error stop; program will stop checking after first ERR
 * `-ncs` program will stop checking after first (wa or error or tle)
+* `-tera` used with `-was`, `-tles`, `-errs`, `-ncs` will ask if you want to stop checking
 * `-savwa` when your solution answer is bad SolutionChecker will save it into `input_file_directory/solution.wa/output_file_name.wa`
 * `-time` for example `-time 1.08s`; default is `-time ""`; it will kill process after provided time
 * `-stal` for example `-stal 1024`, `-stal unlimited`; stack limit in KB
